@@ -188,19 +188,6 @@ This implementation is based on the research paper:
 - Comparative analysis across multiple user preference scenarios
 - Real-world data validation with Nordic electricity markets
 
-## 🎓 Academic Usage
-
-This project was developed as a bachelor's thesis in Computer Science at Sapienza University of Rome. If you use this work in academic research, please cite:
-
-```bibtex
-@mastersthesis{imperati2021hems,
-  title={Valutazione di un Home Energy Management System basato su Reinforcement Learning},
-  author={Imperati, Vincenzo},
-  year={2021},
-  school={Sapienza Università di Roma},
-  type={Bachelor's thesis}
-}
-```
 
 ## 🔬 Future Enhancements
 
@@ -221,20 +208,4 @@ Contributions are welcome! Areas for improvement:
 4. **Documentation** - Code comments and usage examples
 5. **Performance** - Optimization for larger scale deployments
 
-## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Author
-
-**Vincenzo Imperati**
-- 🎓 Computer Science Student, Sapienza University of Rome
-- 👨‍🏫 Supervisor: Prof. Igor Melatti
-
-## 🙏 Acknowledgments
-
-- **Prof. Igor Melatti** - Thesis supervisor and guidance
-- **Nord Pool** - Historical electricity price data
-- **Test-An-EV Project** - Real-world EV usage patterns
-- **SmartHG Project** - Home energy consumption datasets
-- **IEEE Smart Grid Community** - Research foundation and inspiration
